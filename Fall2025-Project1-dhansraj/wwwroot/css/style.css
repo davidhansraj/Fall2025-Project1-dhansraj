@@ -1,0 +1,73 @@
+﻿body {
+    background-color: black;
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
+/* Container for centering content */
+.media-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+/* Title */
+#Title {
+    font-size: 3em;
+    margin: 20px 0;
+}
+
+/* Make Image Circular */
+#CoverArt {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto;
+    border: 3px solid white; /* helps visually confirm it's circular */
+}
+
+/* IMDB Rating */
+#Rating {
+    font-size: 1.5em;
+    margin-bottom: 20px;
+}
+
+/* Summary */
+#Summary {
+    width: 60%;
+    margin: 0 auto 20px auto;
+    line-height: 1.5em;
+}
+
+/* Actor List */
+#Actors {
+    list-style-type: disc;
+    padding-left: 0;
+    margin-bottom: 20px;
+}
+
+/* Trailer */
+#Trailer {
+    width: 560px;
+    height: 315px;
+    margin-bottom: 20px;
+    border: none;
+}
+
+/* IMDB Link */
+a {
+    color: #FFD700;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+    a:hover {
+        text-decoration: underline;
+    }
